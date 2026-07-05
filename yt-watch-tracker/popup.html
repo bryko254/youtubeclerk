@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div id="popup-container">
+        <header>
+            <div class="logo-container">
+                <img src="icons/icon48.png" class="logo" alt="logo">
+                <h1>YouTube Watch Tracker</h1>
+            </div>
+            <span class="stats" id="total-stats">Views: 0</span>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Search watched videos...">
+        </div>
+
+        <div id="history-list">
+            <!-- Dynamically populated -->
+        </div>
+
+        <div class="footer">
+            <button id="clear-all-btn">Clear All History</button>
+            <span class="footer-text">v1.0</span>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>

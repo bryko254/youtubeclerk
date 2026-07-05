@@ -1,0 +1,65 @@
+#yt-watch-tracker-toast {
+    position: fixed;
+    top: 80px;
+    right: 24px;
+    background-color: #212121;
+    color: #ffffff;
+    border-left: 4px solid #ff0000;
+    padding: 12px 16px;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+    z-index: 99999;
+    font-family: 'Roboto', 'Arial', sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-width: 280px;
+    max-width: 380px;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    transform: translateY(-20px);
+    opacity: 0;
+    pointer-events: auto;
+}
+
+#yt-watch-tracker-toast.show {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+#yt-watch-tracker-toast-content {
+    flex-grow: 1;
+}
+
+#yt-watch-tracker-toast-title {
+    font-size: 13px;
+    font-weight: 500;
+    margin: 0;
+    color: #ffffff;
+    line-height: 1.4;
+}
+
+#yt-watch-tracker-toast-title strong {
+    color: #ff4d4d;
+    font-weight: 700;
+}
+
+#yt-watch-tracker-toast-sub {
+    font-size: 11px;
+    color: #aaaaaa;
+    margin: 4px 0 0 0;
+}
+
+#yt-watch-tracker-toast-close {
+    background: none;
+    border: none;
+    color: #aaaaaa;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 0 4px;
+    line-height: 1;
+    transition: color 0.2s;
+}
+
+#yt-watch-tracker-toast-close:hover {
+    color: #ffffff;
+}
